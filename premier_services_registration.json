@@ -1,0 +1,22 @@
+{
+  "formTitle": "Premier Services Registration",
+  "personalDetails": {
+    "name": "Jay M Gandhi",
+    "dateOfBirth": "05/10/1984",
+    "mobile": "96******10",
+    "email": "ja*******84@gmail.com",
+    "pan": "AIXXXXXX9Q",
+    "passportNumber": ""
+  },
+  "eligiblePolicies": [
+    {
+      "name": "Sri. Jay Mahendra Gandhi",
+      "policyNumber": "718243707",
+      "dateOfBirth": "05/10/1984",
+      "premiumINR": "7,666.00"
+    }
+  ],
+  "declarationUrl": "https://www.licindia.in",
+  "signaturePresent": true
+}
+
