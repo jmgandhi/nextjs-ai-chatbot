@@ -1,0 +1,14 @@
+version: 2
+
+models:
+  - name: customers
+    description: Cleaned customers modeled from the raw seed.
+    columns:
+      - name: customer_id
+        description: Surrogate integer id.
+        tests:
+          - not_null
+          - unique
+      - name: first_name
+      - name: last_name
+      - name: email
