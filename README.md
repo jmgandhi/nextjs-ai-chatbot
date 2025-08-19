@@ -60,3 +60,40 @@ pnpm dev
 ```
 
 Your app template should now be running on [localhost:3000](http://localhost:3000).
+
+## dbt (analytics) quickstart
+
+This repo includes a minimal dbt project under `dbt/` that materializes example models against Postgres.
+
+1. Configure connection (environment variables):
+
+```bash
+export DBT_HOST=localhost
+export DBT_PORT=5432
+export DBT_USER=postgres
+export DBT_PASSWORD=postgres
+export DBT_DBNAME=postgres
+export DBT_SCHEMA=analytics
+```
+
+2. Create your `~/.dbt/profiles.yml` using `dbt/profiles.example.yml` as a reference, or run dbt with `DBT_PROFILES_DIR=dbt`.
+
+```bash
+# Option A: use a global profiles file
+mkdir -p ~/.dbt && cp dbt/profiles.example.yml ~/.dbt/profiles.yml
+
+# Option B: run with local profiles dir
+export DBT_PROFILES_DIR="$(pwd)/dbt"
+```
+
+3. From `dbt/`, install deps (none required), seed data, run models, and test:
+
+```bash
+cd dbt
+dbt debug
+dbt seed
+dbt run
+dbt test
+```
+
+The example seed `raw_customers.csv` builds `customers` and `customers_clean` models. Update `dbt/models/` and `dbt/seeds/` to add your own transformations.

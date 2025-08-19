@@ -41,3 +41,8 @@ yarn-error.log*
 /playwright-report/
 /blob-report/
 /playwright/*
+
+# dbt
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
